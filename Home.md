@@ -1,5 +1,6 @@
 <img src="https://www.opencompute.org/build/assets/media/logo.0f244714.svg" width="250" align="right" style="padding-right:20px; margin-right:20px;">
-# Welcome to the OCP-Public wiki!
+
+# Welcome to the OCP-Public wiki
 The Open Compute Project is a rapidly growing community of engineers around the world whose mission is to design and enable the delivery of the most efficient server, storage and data center hardware designs available for scalable computing. Currently there are eleven Project Groups that individuals and organizations can get involved with and participate in.
 
 ## Participate
