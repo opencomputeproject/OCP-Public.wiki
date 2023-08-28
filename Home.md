@@ -47,7 +47,7 @@ The OCP Foundation is governed by its Board of Directors:
 
 The Board of Directors charters the Projects and sets the strategic mission and focus of the OCP Foundation.
 
-##Incubation Committee
+## Incubation Committee
 The Incubation Committee (IC) reviews and approves all new specs which are submitted to the OCP Foundation.
 
 The IC Chair positions are appointed by the OCP Foundation Board.
