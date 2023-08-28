@@ -17,7 +17,7 @@ Corporate Tiered Membership
 * [Contribution Agreements](https://www.opencompute.org/contributions/agreements)
 
 # Foundation Structure
-The Open Compute Project Foundation is a Delaware corporation under IRC 501(c)(6).
+The Open Compute Project Foundation is a corporation under IRC 501(c)(6).
 
 ## OCP Staff
 | Name| Title | Email |
@@ -37,8 +37,13 @@ The Open Compute Project Foundation is a Delaware corporation under IRC 501(c)(6
 ## Board of Directors
 The OCP Foundation is governed by its Board of Directors:
 
-### Chair and President
-* Rebecca Weekly, Cloudflare
+### Chair and Members
+* Zaid Kahn, Microsoft - _Board Chair_
+* Anurag Handa, Intel - _Board Member_
+* David Ramku, Meta - _Board Member_
+* Amber Huffman, Google - _Board Member_
+* Andy Bechtolsheim, Individual - _Board Member_
+* George Tchaparian, OCP - _Board Member_
 The Board of Directors charters the Projects and sets the strategic mission and focus of the OCP Foundation.
 
 ##Incubation Committee
@@ -62,6 +67,7 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * [Security](https://www.opencompute.org/wiki/Security)
 * [Server](https://www.opencompute.org/wiki/Server)
 * [Storage](https://www.opencompute.org/wiki/Storage)
+* [Sustainability](https://www.opencompute.org/wiki/OCP_Sustainability_Project)
 * [Telcos](https://www.opencompute.org/wiki/Telcos)
 * [Time Appliance Project](https://www.opencompute.org/wiki/Time_Appliance_Project)
 
