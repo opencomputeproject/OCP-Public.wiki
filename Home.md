@@ -44,6 +44,7 @@ The OCP Foundation is governed by its Board of Directors:
 * Amber Huffman, Google - _Board Member_
 * Andy Bechtolsheim, Individual - _Board Member_
 * George Tchaparian, OCP - _Board Member_
+
 The Board of Directors charters the Projects and sets the strategic mission and focus of the OCP Foundation.
 
 ##Incubation Committee
