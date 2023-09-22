@@ -4,7 +4,7 @@
 The Open Compute Project is a rapidly growing community of engineers around the world whose mission is to design and enable the delivery of the most efficient server, storage and data center hardware designs available for scalable computing. Currently there are eleven Project Groups that individuals and organizations can get involved with and participate in.
 
 ## Participate
-If you are interested in working with the Open Compute Project, we are glad to welcome you to our community. There are several ways to get involved with OCP. We encourage everyone to take a look at the [OCP website](http://www.opencompute.org/) and to sign up for our [mailing lists](https://ocp-all.groups.io/g/main) to participate in the project meetings.
+If you are interested in working with the Open Compute Project, we are glad to welcome you to our community. There are several ways to get involved with OCP. We encourage everyone to take a look at the [OCP website](https://www.opencompute.org/) and to sign up for our [mailing lists](https://ocp-all.groups.io/g/main) to participate in the project meetings.
 
 ## How to Join
 * [Become a Member](https://www.opencompute.org/membership/how-to-join)
@@ -52,7 +52,7 @@ The Incubation Committee (IC) reviews and approves all new specs which are submi
 
 The IC Chair positions are appointed by the OCP Foundation Board.
 
-The IC seats that mirror the OCP Projects are elected seats. For more information on the community election process go to: [OCP Governance](http://www.opencompute.org/wiki/Governance)
+The IC seats that mirror the OCP Projects are elected seats. For more information on the community election process go to: [OCP Governance](https://www.opencompute.org/wiki/Governance)
 
 * [IC Members](https://www.opencompute.org/wiki/IC_Members)
 * [IC Meetings](https://www.opencompute.org/wiki/IC_Meetings)
