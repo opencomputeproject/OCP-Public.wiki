@@ -52,8 +52,8 @@ The SC seats that mirror the OCP Projects are elected seats.
 * [Steering Committee WIKI](https://github.com/opencomputeproject/OCP-SC-Steering-Committee/wiki)
 
 ## OCP Project Groups
-Specifications and designs are contributed to the OCP Foundation through the OCP Projects. Each Project Group has Project Leads. The Project Leads run the monthly project calls and assist with specification & design submissions. To join the conversation and attend a project meeting, visit the OCP Projects page here.
-* [Cooling Environments](https://www.opencompute.org/wiki/Cooling_Environments)
+Specifications and designs are contributed to the OCP Foundation through the OCP Projects. Each Project Group has Project Leads. The Project Leads run the monthly project calls and assist with specification & design submissions. To join the conversation and attend a project meeting, visit the OCP Projects below.
+* Cooling Environments [Website](https://www.opencompute.org/projects/cooling-environments) | [WIKI](https://github.com/opencomputeproject/OCP-CE-Cooling_Environments/wiki)
 * [Data Center Facility](https://www.opencompute.org/wiki/Data_Center_Facility)
 * [Hardware Management](https://www.opencompute.org/wiki/Hardware_Management)
 * [Networking](https://www.opencompute.org/wiki/Networking)
