@@ -10,7 +10,7 @@ If you are interested in working with the Open Compute Project, we are glad to w
 * [Become a Member](https://www.opencompute.org/membership/how-to-join)
 Corporate Tiered Membership
 * [Membership Agreements](https://www.opencompute.org/membership/agreements)
-* [Membership Directory](https://www.opencompute.org/membership/membership-organizational-directory)
+* [Membership Directory](https://www.opencompute.org/membership/membership-directory)
 
 ## How to Contribute
 * [OCP Contribution Process](https://www.opencompute.org/contributions/how-to-contribute)
