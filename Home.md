@@ -88,7 +88,7 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * [Contribution Process](https://www.opencompute.org/contributions/how-to-contribute)
 
 ## Governance
-* [Governance](https://www.opencompute.org/documents/ocp-governance-updated-june-10th-2021)
+* [Governance](https://www.opencompute.org/documents/ocp-governance-updated-june-1-2023)
 
 ## Licensing
 * This work is licensed under Creative Commons Attribution 4.0 International License.
