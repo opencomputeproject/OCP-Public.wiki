@@ -14,19 +14,22 @@ If you are interested in working with the Open Compute Project, we are glad to w
 * [Membership Directory](https://www.opencompute.org/membership/membership-directory)
 
 ## OCP Staff
-| Name| Title | Email |
-| ----------- | ----------- | ----------- |
-| George Tchaparian | CEO | |
-| Bijan Nowroozi | CTO | |
-| Rob Coyle | Community Technical Program Manager | [rob@opencompute.org](mailto:rob@opencompute.org)
-| Bill Carter | OCP Fellow Emeritus | |
-| Dirk Van Slyke | Chief Marketing Officer | [dirkv@opencompute.org](mailto:dirkv@opencompute.org)
-| Steve Helvie | VP of Emerging Markets | [steve@opencompute.org](mailto:steve@opencompute.org)
-| Cliff Grossner | VP Market Intelligence | [cliff@opencompute.org](mailto:cliff@opencompute.org)
-| Kali Burdette | Director of Global Events | [kali@opencompute.org](mailto:kali@opencompute.org)
-| Michael Schill | Community Director | [michael@opencompute.org](mailto:michael@opencompute.org)
-| Kevin Kifer | IT Manager | [kevin@opencompute.org](mailto:kevin@opencompute.org)
-| Kate Hendle | Meeting Planner | [kate@opencompute.org](mailto:kate@opencompute.org)
+| Name               | Title                                        | Email                                                      |
+|--------------------|----------------------------------------------|------------------------------------------------------------|
+| George Tchaparian  | Chief Executive Officer                      |                                                            |
+| Bijan Nowroozi     | Chief Technology Officer                     | [bijan@opencompute.org](mailto:bijan@opencompute.org)      |
+| Dirk Van Slyke     | Chief Marketing Officer                      | [dirkv@opencompute.org](mailto:dirkv@opencompute.org)      |
+| Steve Helvie       | VP Emerging Markets                          | [steve@opencompute.org](mailto:steve@opencompute.org)      |
+| Cliff Grossner     | Chief Innovation Officer                     | [cliff@opencompute.org](mailto:cliff@opencompute.org)      |
+| Rob Coyle          | Community Technical Program Manager          | [rob@opencompute.org](mailto:rob@opencompute.org)          |
+| Nick Bullock       | Director of Finance                          | [nick@opencopmute.org](mailto:nick@opencompute.org)        |
+| Kali Burdette      | Director of Global Events                    | [kali@opencompute.org](mailto:kali@opencompute.org)        |
+| Michael Schill     | Director of Community                        | [michael@opencompute.org](mailto:michael@opencompute.org)  |
+| Kevin Kifer        | IT Manager                                   | [kevin@opencompute.org](mailto:kevin@opencompute.org)      |
+| Kate Hendle        | Manager of Events                            | [kate@opencompute.org](mailto:kate@opencompute.org)        |
+| Mark Dansie        | OCP Ready<sup>&trade;</sup> Facilities Lead  | [mark@opencompute.org](mailto:mark@opencompute.org)        |
+| Lesya Dymyd        | Future Technologies Symposium Chair          | [lesya@opencompute.org](mailto:lesya@opencompute.org)      |
+| Bill Carter        | OCP Fellow Emeritus                          |                                                            |
 
 ## Board of Directors
 The OCP Foundation is governed by its Board of Directors:
