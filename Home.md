@@ -47,15 +47,15 @@ The OCP Foundation is governed by its Board of Directors:
 
 The Board of Directors charters the Projects and sets the strategic mission and focus of the OCP Foundation.
 
-## Incubation Committee
-The Incubation Committee (IC) reviews and approves all new specs which are submitted to the OCP Foundation.
+## Steering Committee
+The Steering Committee (SC) reviews and approves all new specs which are submitted to the OCP Foundation.
 
-The IC Chair positions are appointed by the OCP Foundation Board.
+The SC Chair positions are appointed by the OCP Foundation Board.
 
-The IC seats that mirror the OCP Projects are elected seats. For more information on the community election process go to: [OCP Governance](https://www.opencompute.org/wiki/Governance)
+The SC seats that mirror the OCP Projects are elected seats.
 
-* [IC Members](https://www.opencompute.org/wiki/IC_Members)
-* [IC Meetings](https://www.opencompute.org/wiki/IC_Meetings)
+* For more information on the community election process go to: [OCP Governance](https://www.opencompute.org/wiki/Governance)
+* [Steering Committee WIKI](https://github.com/opencomputeproject/OCP-SC-Steering-Committee/wiki)
 
 ## OCP Project Groups
 Specifications and designs are contributed to the OCP Foundation through the OCP Projects. Each Project Group has Project Leads. The Project Leads run the monthly project calls and assist with specification & design submissions. To join the conversation and attend a project meeting, visit the OCP Projects page here.
