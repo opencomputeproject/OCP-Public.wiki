@@ -9,16 +9,9 @@ If you are interested in working with the Open Compute Project, we are glad to w
 ## How to Join
 * [Become a Member](https://www.opencompute.org/membership/how-to-join)
 
-Corporate Tiered Membership
+### Corporate Tiered Membership
 * [Membership Agreements](https://www.opencompute.org/membership/agreements)
 * [Membership Directory](https://www.opencompute.org/membership/membership-directory)
-
-## How to Contribute
-* [OCP Contribution Process](https://www.opencompute.org/contributions/how-to-contribute)
-* [Contribution Agreements](https://www.opencompute.org/contributions/agreements)
-
-# Foundation Structure
-The Open Compute Project Foundation is a corporation under IRC 501(c)(6).
 
 ## OCP Staff
 | Name| Title | Email |
@@ -85,11 +78,43 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 
 ## Contributions
 * [OCP Contributions](https://www.opencompute.org/contributions)
-* [Contribution Process](https://www.opencompute.org/contributions/how-to-contribute)
+* [OCP Contribution Process](https://www.opencompute.org/contributions/how-to-contribute)
+* [Contribution Agreements](https://www.opencompute.org/contributions/agreements)
+
+## Events
+General information for all OCP events can be found on the website's [Upcoming Events](https://www.opencompute.org/events/upcoming-events) page.
+
+As our community continues to grow, we will be implementing remote participation options (details are still being worked out) and as such we have added a Video Policy for all our events which can be found below.
+
+### OCP Summits
+The Open Compute Project Foundation hosts annual summits, where the community meets and discusses the latest developments with OCP. Summits offer a chance to hear from speakers and panels, get the latest announcements, view demonstrations, visit booths, and network with others in the community.
+
+### OCP Engineering Workshops
+The Open Compute Project Foundation will host a series of engineering workshops each year to build on the community. The goals of these are:
+
+Increased community participation and stickiness. Increase the OCP technology portfolio; depth and breadth of specifications and charters. Drive the product-ionization of OCP’s specifications. A good example here is the Intel’s interconnect technology that enables Sipho. Solidify specification versioning pipeline, release process, naming conventions. Take into account/understand the suppliers needs and OCP partners needs; AMDs Roadrunner and the associated release and deployment is a good example here. Implementation of OCP’s legal framework (CLA’s, OWFa’s). Building out/addressing technologies for new sectors.
+
+### Events Video Policy
+We are planning on video taping some sessions in order to be more inclusive to Open Compute Community of contributors who are not attending.
+
+Under the terms set below, you hereby consent to and authorize the use by of any and all photographs, video images and audio taken of me including derivative works thereof, and any reproduction of them in any form in any media whatsoever (such as books, DVDs, etc.), throughout the world at the Open Compute Summit and OCP Engineering Workshops.
+
+You also consent to the use of your own name the aforesaid photographs, video images or audio.
+
+You hereby release any and all claims whatsoever in connection with the use of your photographs, video images, audio and name and the reproduction thereof as aforesaid. This work and any and all photographs, video images and audio taken of you including derivative works thereof, and any reproduction of them in any form in any media whatsoever (such as books, DVDs, etc.), throughout the world are licensed under the Creative Commons Attribution-ShareAlike 3.0 License as described below:
+
+We are free: to Share - to copy, distribute and transmit the work to Remix - to adapt the work
+
+Under the following conditions: Attribution - We must attribute the work in the manner specified by the author or licensor (but not in any way that suggests that you endorse us or our use of the work). Share Alike - If we alter, transform, or build upon this work, we may distribute the resulting work only under the same, similar or a compatible license.
+
+To view a copy of this license, visit [http://creativecommons.org/licenses/by-sa/3.0/](http://creativecommons.org/licenses/by-sa/3.0/)
+
+## Foundation Structure
+The Open Compute Project Foundation is a corporation under IRC 501(c)(6).
 
 ## Governance
 * [Governance](https://www.opencompute.org/documents/ocp-governance-updated-june-1-2023)
 
 ## Licensing
-* This work is licensed under Creative Commons Attribution 4.0 International License.
-* Copyright 2023 [Open Compute Project Foundation](https://www.opencompute.org/).
+* This work is licensed under Creative Commons Attribution 4.0 International License
+* Copyright 2023 [Open Compute Project Foundation](https://www.opencompute.org/)
