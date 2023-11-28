@@ -55,7 +55,7 @@ The SC Chair positions are appointed by the OCP Foundation Board.
 
 The SC seats that mirror the OCP Projects are elected seats.
 
-* For more information on the community election process go to: [OCP Governance](https://www.opencompute.org/wiki/Governance)
+* More information on the community election process can be found in the [OCP Governance](https://www.opencompute.org/documents/ocp-governance-updated-june-1-2023) documentation.
 * [Steering Committee WIKI](https://github.com/opencomputeproject/OCP-SC-Steering-Committee/wiki)
 
 ## OCP Project Groups
