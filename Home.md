@@ -8,6 +8,7 @@ If you are interested in working with the Open Compute Project, we are glad to w
 
 ## How to Join
 * [Become a Member](https://www.opencompute.org/membership/how-to-join)
+
 Corporate Tiered Membership
 * [Membership Agreements](https://www.opencompute.org/membership/agreements)
 * [Membership Directory](https://www.opencompute.org/membership/membership-directory)
