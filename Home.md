@@ -67,7 +67,8 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * [Time Appliance Project](https://www.opencompute.org/wiki/Time_Appliance_Project)
 
 ## Future Technologies Initiative
-* [OCP Future Technologies Initiative](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative)
+* [Website](https://www.opencompute.org/projects/future-technologies-initiative)
+* [WIKI](https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative/wiki)
 
 ## Regional Communities
 * [OCP China](https://www.opencompute.org/wiki/OCP_Regional_Community:_China)
