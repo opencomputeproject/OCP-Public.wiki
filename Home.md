@@ -75,7 +75,7 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 
 ## Regional Communities
 * OCP China - [Website](https://www.opencompute.org/projects/regional-project-community-PRC) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-PRC-Peoples_Republic_of_China/wiki)
-* OCP Europe - [Website](https://www.opencompute.org/projects/regional-project-community-europ) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Europe/wiki)
+* OCP Europe - [Website](https://www.opencompute.org/projects/regional-project-community-europe) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Europe/wiki)
 * OCP Japan - [Website](https://www.opencompute.org/projects/regional-project-community-japan) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Japan/wiki)
 * OCP Korea - [Website](https://www.opencompute.org/projects/regional-project-community-korea) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Korea/wiki)
 * OCP Taiwan - [Website](https://www.opencompute.org/projects/regional-project-community-taiwan) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Taiwan/wiki)
