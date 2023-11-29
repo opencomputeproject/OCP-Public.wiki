@@ -63,7 +63,7 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * [Open System Firmware](https://www.opencompute.org/wiki/Open_System_Firmware)
 * Rack & Power - [Website](https://www.opencompute.org/projects/rack-and-power) | [WIKI](https://github.com/opencomputeproject/OCP-RP-Rack-and-Power/wiki)
 * [Security](https://www.opencompute.org/wiki/Security)
-* [Server](https://www.opencompute.org/wiki/Server)
+* Server - [Website](https://www.opencompute.org/projects/server) | [WIKI](https://github.com/opencomputeproject/OCP-SVR-Server/wiki)
 * [Storage](https://www.opencompute.org/wiki/Storage)
 * [Sustainability](https://www.opencompute.org/wiki/OCP_Sustainability_Project)
 * [Telcos](https://www.opencompute.org/wiki/Telcos)
