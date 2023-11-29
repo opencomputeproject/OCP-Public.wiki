@@ -74,11 +74,11 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * [WIKI](https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative/wiki)
 
 ## Regional Communities
-* [OCP China](https://www.opencompute.org/wiki/OCP_Regional_Community:_China)
-* [OCP Europe](https://www.opencompute.org/wiki/OCP_Regional_Community:_Europe)
-* [OCP Japan](https://www.opencompute.org/wiki/OCP_Regional_Community:_Japan)
-* [OCP Korea](https://www.opencompute.org/wiki/OCP_Regional_Community:_Korea)
-* [OCP Taiwan](https://www.opencompute.org/wiki/OCP_Regional_Community:_Taiwan)
+* OCP China - [Website](https://www.opencompute.org/projects/regional-project-community-PRC) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-PRC-Peoples_Republic_of_China/wiki)
+* OCP Europe - [Website](https://www.opencompute.org/projects/regional-project-community-europ) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Europe/wiki)
+* OCP Japan - [Website](https://www.opencompute.org/projects/regional-project-community-japan) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Japan/wiki)
+* OCP Korea - [Website](https://www.opencompute.org/projects/regional-project-community-korea) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Korea/wiki)
+* OCP Taiwan - [Website](https://www.opencompute.org/projects/regional-project-community-taiwan) | [WIKI](https://github.com/opencomputeproject/OCP-Regional-Taiwan/wiki)
 
 ## Contributions
 * [OCP Contributions](https://www.opencompute.org/contributions)
