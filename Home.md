@@ -66,7 +66,7 @@ Specifications and designs are contributed to the OCP Foundation through the OCP
 * Server - [Website](https://www.opencompute.org/projects/server) | [WIKI](https://github.com/opencomputeproject/OCP-SVR-Server/wiki)
 * Storage - [Website](https://www.opencompute.org/projects/storage) | [WIKI](https://github.com/opencomputeproject/OCP-STO-Storage/wiki)
 * Sustainability - [Website](https://www.opencompute.org/projects/sustainability) | [WIKI](https://github.com/opencomputeproject/OCP-SUS-Sustainability/wiki)
-* [Telcos](https://www.opencompute.org/wiki/Telcos)
+* Telcos - [Website](https://www.opencompute.org/projects/telco) | [WIKI](https://github.com/opencomputeproject/OCP-Telco/wiki)
 * [Time Appliance Project](https://www.opencompute.org/wiki/Time_Appliance_Project)
 
 ## Future Technologies Initiative
