@@ -28,7 +28,6 @@ If you are interested in working with the Open Compute Project, we are glad to w
 | Kevin Kifer        | IT Manager                                   | [kevin@opencompute.org](mailto:kevin@opencompute.org)      |
 | Kate Hendle        | Manager of Events                            | [kate@opencompute.org](mailto:kate@opencompute.org)        |
 | Mark Dansie        | OCP Ready<sup>&trade;</sup> Facilities Lead  | [mark@opencompute.org](mailto:mark@opencompute.org)        |
-| Lesya Dymyd        | Future Technologies Symposium Chair          | [lesya@opencompute.org](mailto:lesya@opencompute.org)      |
 | Bill Carter        | OCP Fellow Emeritus                          |                                                            |
 
 ## Board of Directors
